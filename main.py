@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""CLI entry point for the custom RAG assistant with Redis memory and booking."""
 
 from __future__ import annotations
 
